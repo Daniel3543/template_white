@@ -1,0 +1,82 @@
+.c8 {
+    padding-top: 175px;
+    gap: 135px;
+    background: white;
+
+    .info {
+        gap: 35px;
+    }
+
+    .info>p {
+        font-size: 25px;
+        font-weight: 600;
+    }
+
+    .info>span:nth-of-type(1) {
+        color: gray;
+        font-size: 23px;
+    }
+
+    .info>span:nth-of-type(2) {
+        color: gray;
+        font-size: 20px;
+    }
+
+    .info>.input_button {
+        display: flex;
+    }
+
+    .info>.input_button>input {
+        width: 400px;
+        height: 60px;
+        border: 1px solid rgba(128, 128, 128, 0.515);
+        text-indent: 30px;
+        border-radius: 30px 0px 0px 30px;
+        font-size: 22px;
+        color: gray;
+    }
+
+    .info>.input_button>input:hover {
+        transition: all .4s;
+        box-shadow: 2px 2px 22px -4px gray;
+
+    }
+
+    .info>.input_button>button {
+        border-radius: 0px 30px 30px 0px;
+        width: 200px;
+        height: 60px;
+        background: #4985FF;
+        color: white;
+        font-size: 20px;
+    }
+
+    .vvv {
+        padding: 75px 75px;
+        width: 100%;
+        background: #F6F6F8;
+    }
+
+    .vvv> .carcas >.footer {
+        gap: 25px;
+        height: 190px;
+    }
+
+    .vvv> .carcas >.footer>p {
+        font-size: 20px;
+        font-weight: 600;
+    }
+
+    .vvv> .carcas >.footer>span {
+        color: gray;
+        font-size: 14px;
+
+    }
+    
+    .line {
+        width: 1150px;
+        height: 2px;
+        background: rgb(70, 66, 66);
+    }
+
+}

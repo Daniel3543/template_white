@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  user-select: none;
+  outline: none;
+  border: none;
+  list-style-type: none;
+  text-decoration: none;
+  font-family: sans-serif;
+  font-weight: 100;
+}
+
+#root {
+  background: black;
+}
+
+.x {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.fcs {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  flex-direction: column;
+}
+
+.fcc {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.sb {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.carcas {
+  width: 1440px;
+}

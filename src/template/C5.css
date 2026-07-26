@@ -1,0 +1,52 @@
+.c5 {
+  padding: 100px 0;
+  text-align: center;
+  background: rgb(231, 231, 231);
+
+  h2 {
+    color: black;
+    font-size: 35px;
+    font-weight: 700;
+  }
+
+  p {
+    color: rgb(68, 68, 68);
+  }
+
+  .photos-text {
+    max-width: 700px;
+    margin: 20px auto 60px;
+  }
+
+  .photos-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+  }
+
+  .photo-card {
+    width: 255px;
+    height: 255px;
+  }
+
+  .photo-card {
+    img {
+      width: 300px;
+      height: 300px;
+      object-fit: cover;
+      border-radius: 10px;
+
+    }
+  }
+
+  .photos-btn {
+    margin-top: 70px;
+    background: #4985FF;
+    color: white;
+    padding: 14px 55px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 17px;
+  }
+}

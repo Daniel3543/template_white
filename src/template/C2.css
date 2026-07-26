@@ -1,0 +1,163 @@
+.c2 {
+    min-height: 750px;
+    background: white;
+    padding: 75px 0px;
+    gap: 135px;
+
+    .info {
+        gap: 35px;
+        text-align: center;
+
+        p {
+            font-size: 35px;
+            font-weight: 550;
+        }
+
+        span {
+            color: gray;
+            font-size: 19px;
+            line-height: 30px;
+        }
+
+    }
+}
+
+
+.c2>.all {
+    width: 1150px;
+
+    .test {
+        width: 250px;
+        gap: 15px;
+        position: relative;
+        font-size: 18px;
+        line-height: 27px;
+
+        p {
+            font-size: 21px;
+            font-weight: 550;
+        }
+
+        button {
+            border-radius: 50%;
+            border: 3px double dodgerblue;
+            outline: 3px double #d0d0d0;
+            font-size: 34px;
+            padding: 14px 19px;
+            background: white;
+            position: absolute;
+            top: 0px;
+            left: 0px;
+            transform: translate(-125%, -15px);
+
+            svg {
+                color: dodgerblue;
+            }
+        }
+    }
+}
+
+@media screen and (max-width : 1440px) {
+    .c2 {
+        .info {
+            p {
+                font-size: 30px;
+            }
+
+            span {
+                font-size: 15px;
+                line-height: 25px;
+            }
+        }
+    }
+
+    .c2>.all {
+        width: 850px;
+
+        .test {
+            width: 190px;
+            font-size: 14px;
+            line-height: 23px;
+
+            p {
+                font-size: 17px;
+            }
+
+            button {
+                font-size: 25px;
+                padding: 10px 10px;
+                display: flex;
+            }
+        }
+    }
+
+}
+
+@media screen and (max-width : 1024px) {
+    .c2 {
+        min-height: 550px;
+
+        .info {
+            p {
+                font-size: 25px;
+            }
+
+            span {
+                font-size: 12px;
+                line-height: 20px;
+            }
+        }
+    }
+
+    .c2>.all {
+        width: 650px;
+
+        .test {
+            width: 150px;
+            font-size: 11px;
+            line-height: 20px;
+
+            p {
+                font-size: 15px;
+            }
+
+            button {
+                font-size: 20px;
+            }
+        }
+    }
+
+}
+
+@media screen and (max-width: 1024px) {
+    .c2>.all {
+        width: 100%;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
+
+        .test {
+            flex-direction: column-reverse;
+            justify-content: center;
+            align-items: center;
+            gap: 25px;
+            width: auto !important;
+            
+            p {
+                font-size: 23px;
+            }
+
+            span {
+                font-size: 16px;
+                width: 300px;
+                text-align: center;
+            }
+
+            button {
+                position: static;
+                transform: translate(0%, 0%);
+            }
+        }
+    }
+}
